@@ -8,6 +8,8 @@
     <title>Final project - pictures</title>
 </head>
 <body>
+
+    <img src="src/spin/you-spin-me-right-round-you-spin-me.webp" alt="" title="you-spin-me-right-round-you-spin-me.webp" id="spin">
     <div class="main" style="margin: 5% 15% 0 15%;">
         <p id="submitted-text"></p>
         <p id="selected-element"></p>
@@ -29,6 +31,10 @@
         document.getElementById("selected-element").textContent =
             `Selected element: ${params.get("element") || "(none)"}`;
 
+        const X = [...(params.get("text") || "")].length;
+        const corner_pic = document.getElementById("spin");
+        corner_pic.style.setProperty("--rot", `${X*10}deg`)
+
         const theme = params.get("element");
         document.documentElement.dataset.element = theme
         const img = document.getElementById("theme-image");
@@ -47,6 +53,7 @@
             const file = files[current];
             img.src = `src/${theme}/${file}`;
             img.alt = `${theme} picture ${current + 1} of ${n}`;
+            img.title = `${file}`
         }
 
         function step(delta) {

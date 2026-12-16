@@ -70,6 +70,16 @@ form a:hover {
     width: 40vw;
 }
 
+#spin {
+    position: fixed;
+    margin: 20px;
+    width: 200px;
+    transform: rotate(var(--rot, 0deg));
+    transform-origin: center;
+    top: 0;
+    right: 0;
+}
+
 .viewer {
     display: inline-flex;
     border-radius: 15px;
