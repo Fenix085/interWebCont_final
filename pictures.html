@@ -19,6 +19,22 @@
             `Text: ${params.get("text") || "(none)"}`;
         document.getElementById("selected-element").textContent =
             `Selected element: ${params.get("element") || "(none)"}`;
+
+        const theme = params.get("element");
+        const img = document.getElementById("theme-image");
+        const message = document.getElementById("selected-element");
+
+        function getRndInteger(min, max) {
+            return Math.floor(Math.random() * (max - min) ) + min;
+        }
+
+        const files = MANIFEST[theme];
+
+        const index = Math.floor(getRndInteger(0, files.length));
+        const file = files[index];
+
+        img.src = `src/${theme}/${file}`;
+        img.alt = `${theme} picture`;
     </script>
 </body>
 </html>

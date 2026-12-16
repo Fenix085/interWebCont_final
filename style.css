@@ -36,3 +36,7 @@ form a{
 form a:hover {
     color: #050e1f;
 }
+
+#theme-image {
+    width: 50%;
+}
