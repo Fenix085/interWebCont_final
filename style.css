@@ -39,6 +39,9 @@ html[data-element="cats"] {
 html[data-element="death"] {
     background-color: black;
 }
+html[data-element="other"] {
+    background-color: beige;
+}
 
 
 .main {

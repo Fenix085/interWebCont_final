@@ -1,4 +1,8 @@
 const MANIFEST = {
+  "spin": [
+    "Noface.webp",
+    "you-spin-me-right-round-you-spin-me.webp"
+  ],
   "cats": [
     "20250425_153258.jpg",
     "7ac599_6344ff2b979645799dd5066e05aefeb5~mv2.webp",
