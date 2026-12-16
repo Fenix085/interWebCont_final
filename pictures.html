@@ -11,7 +11,11 @@
     <div class="main" style="margin: 5% 15% 0 15%;">
         <p id="submitted-text"></p>
         <p id="selected-element"></p>
-        <img src="" alt="" id="theme-image">
+        <div class="viewer">
+            <button id="back" style="border-radius: 15px 0 0 15px;">◀</button>
+            <img src="" alt="" id="theme-image">
+            <button id="forward" style="border-radius:0 15px 15px 0;"">▶</button>
+        </div>
     </div>
     <script>
         const params = new URLSearchParams(window.location.search);
@@ -22,19 +26,38 @@
 
         const theme = params.get("element");
         const img = document.getElementById("theme-image");
-        const message = document.getElementById("selected-element");
 
         function getRndInteger(min, max) {
             return Math.floor(Math.random() * (max - min) ) + min;
         }
 
         const files = MANIFEST[theme];
+        const n = files.length
+        const index = getRndInteger(0, n);
+        
+        let current = index;
+        
+        function render() {
+            const file = files[current];
+            img.src = `src/${theme}/${file}`;
+            img.alt = `${theme} picture ${current + 1} of ${n}`;
+        }
 
-        const index = Math.floor(getRndInteger(0, files.length));
-        const file = files[index];
-
-        img.src = `src/${theme}/${file}`;
-        img.alt = `${theme} picture`;
+        function step(delta) {
+            current = (current + delta + n) % n;
+            render();
+        }
+        
+        render();
+        
+        const back = document.getElementById("back");
+        const forward = document.getElementById("forward");
+        back.addEventListener("click", () => {
+            step(-1);
+        })
+        forward.addEventListener("click", () => {
+            step(1);
+        });
     </script>
 </body>
 </html>

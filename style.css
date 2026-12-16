@@ -38,5 +38,22 @@ form a:hover {
 }
 
 #theme-image {
-    width: 50%;
+    width: auto;
+    height: auto;
+    max-height: 80vh;
+    max-width: 40vw;
+}
+
+.viewer {
+    display: inline-flex;
+    border-radius: 15px;
+}
+
+.viewer button {
+    background: none;
+    background-color: black;
+    border: none;
+    color: white;
+    font-size: large;
+    cursor: pointer;
 }
