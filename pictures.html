@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Final project - pictures</title>
+</head>
+<body>
+    <div class="main" style="margin: 5% 15% 0 15%;">
+        <p id="submitted-text"></p>
+        <p id="selected-element"></p>
+        <img src="" alt="">
+    </div>
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        document.getElementById("submitted-text").textContent =
+            `Text: ${params.get("text") || "(none)"}`;
+        document.getElementById("selected-element").textContent =
+            `Selected element: ${params.get("element") || "(none)"}`;
+    </script>
+</body>
+</html>
