@@ -17,6 +17,11 @@
             <button id="forward" style="border-radius:0 15px 15px 0;"">▶</button>
         </div>
     </div>
+
+    <div class="footer">
+        
+    </div>
+    
     <script>
         const params = new URLSearchParams(window.location.search);
         document.getElementById("submitted-text").textContent =
@@ -25,6 +30,7 @@
             `Selected element: ${params.get("element") || "(none)"}`;
 
         const theme = params.get("element");
+        document.documentElement.dataset.element = theme
         const img = document.getElementById("theme-image");
 
         function getRndInteger(min, max) {

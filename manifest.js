@@ -15,8 +15,23 @@ const MANIFEST = {
     "90-4080052115.webp",
     "appa-avatar-3999656137.gif"
   ],
-  "fire": [],
-  "water": [],
+  "fire": [
+    "Candle.avif",
+    "avatar-zuko.gif"
+  ],
+  "water": [
+    "1280px-Tsunami_by_hokusai_19th_century.jpg",
+    "\u30af\u30fc\u30e9\u30fc\u306e\u52b9\u3044\u305f\u90e8\u5c4b.avif"
+  ],
+  "background": [
+    "1280px-Tsunami_by_hokusai_19th_century.jpg",
+    "aang-su.gif",
+    "cat.gif",
+    "fire.gif",
+    "inc.gif",
+    "land-headed.gif",
+    "sss.gif"
+  ],
   "other": [
     "IMG_20261215_133931_527.jpg",
     "IMG_20261215_133931_737.jpg",
@@ -50,7 +65,8 @@ const MANIFEST = {
     "photo_4_2026-12-15_13-45-46.jpg",
     "photo_7_2026-12-15_13-45-46.jpg",
     "photo_8_2026-12-15_13-45-46.jpg",
-    "photo_9_2026-12-15_13-45-46.jpg"
+    "photo_9_2026-12-15_13-45-46.jpg",
+    "spy-x-family-anyas-classic-meme-face-heh.avif"
   ],
   "earth": [
     "The_Blue_Marble,_AS17-148-22727.jpg",

@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 PATH = Path(__file__).parent
-EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"}
 
 src_dir = PATH.joinpath("src")
 

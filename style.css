@@ -1,10 +1,7 @@
 body,
 html {
     padding: 0;
-    margin-left: 0;
-    margin-top: 0;
-    margin-bottom: 0;
-    height: 100%;
+    margin: 0;
     width: 100%;
     font-family: monospace;
     font-weight: 300;
@@ -13,10 +10,39 @@ html {
 }
 
 html {
+    min-height: 100%;
     background-color: #050e1f;
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100vh;
+}
+
+html[data-element="water"] {
+    background-color: navy;
+}
+html[data-element="earth"] {
+    background-color: brown;
+}
+html[data-element="fire"] {
+    background-color: orangered;
+}
+html[data-element="air"] {
+    background-color: lightcyan;
+}
+html[data-element="cats"] {
+    background-color: orange;
+}
+html[data-element="death"] {
+    background-color: black;
+}
+
+
 .main {
+    flex-shrink: 0;
     background-color: white;
     margin-left: 25%;
     margin-right: 25%;
@@ -40,8 +66,8 @@ form a:hover {
 #theme-image {
     width: auto;
     height: auto;
-    max-height: 80vh;
-    max-width: 40vw;
+    /* max-height: 80vh; */
+    width: 40vw;
 }
 
 .viewer {
@@ -56,4 +82,52 @@ form a:hover {
     color: white;
     font-size: large;
     cursor: pointer;
+}
+
+.footer {
+    height: 150px;
+    flex-shrink: 0;
+    margin-top: 25px;
+}
+
+html[data-element="water"] .footer {
+    background-image: url("src/background/1280px-Tsunami_by_hokusai_19th_century.jpg");
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+}
+html[data-element="earth"] .footer {
+    background-image: url("src/background/land-headed.gif");
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 67vw;
+}
+html[data-element="fire"] .footer {
+    background-image: url("src/background/fire.gif");
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 67vw;
+}
+html[data-element="air"] .footer {
+    background-image: url("src/background/aang-su.gif");
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 67vw;
+}
+html[data-element="cats"] .footer {
+    background-image: url("src/background/cat.gif");
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 67vw;
+}
+html[data-element="other"] .footer {
+    background-image: url("src/background/inc.gif");
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 67vw;
+}
+html[data-element="death"] .footer {
+    background-image: url("src/background/sss.gif");
+    background-repeat: no-repeat;
+    background-size: auto 150%;
+    background-position: 67vw;
 }
